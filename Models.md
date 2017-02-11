@@ -9,4 +9,4 @@ This page serves as a list of models which have been tried to see if they are ge
 ## Models which are not working
 
 
-If you find models that aren't working on our IDE. Please open an issue and we will try to fix the issue.
+If you find models that aren't working on our IDE. Please open an issue. We will try to help.
