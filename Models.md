@@ -2,7 +2,8 @@ This page serves as a list of models which have been tried to see if they are ge
 
 ## Models which are working
 
-- GoogleNet architecture:
-`https://gist.github.com/jimmie33/7ea9f8ac0da259866b854460f4526034`
+- GoogleNet architecture:  
+  `https://gist.github.com/jimmie33/7ea9f8ac0da259866b854460f4526034`  
+  Tested by @anweshknayak
 
 ## Models which are not working
