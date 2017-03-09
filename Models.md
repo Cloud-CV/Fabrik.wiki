@@ -26,6 +26,17 @@ This page serves as a list of models which have been tried to see if they are ge
   `https://gist.github.com/utsavgarg/37262bb660fd76801af1d098c95ab978`  
   Tested by [@utsavgarg](https://github.com/utsavgarg)
 
+- Inception:  
+  `https://github.com/BVLC/caffe/wiki/Model-Zoo#inception-bn-full-imagenet-model`  
+  Tested by [@Omarito2412](https://github.com/Omarito2412)
+
+- Video2Text:  
+  `https://github.com/BVLC/caffe/wiki/Model-Zoo#translating-videos-to-natural-language`  
+  Tested by [@Omarito2412](https://github.com/Omarito2412)
+
+- Cascaded FCN architecture:  
+  `https://github.com/BVLC/caffe/wiki/Model-Zoo#cascaded-fully-convolutional-networks-for-biomedical-image-segmentation`  
+  Tested by [@utsavgarg](https://github.com/utsavgarg)
 
 ## Models which are not working
 
